@@ -13,7 +13,7 @@ I'm self-taught. I build small, careful tools for people and small businesses: a
 
 ## What I've built
 
-- **[Anabasis](https://github.com/Frezzaroukos/anabasis)**: an offline-first tracker for weighted calisthenics and skill progressions. React and TypeScript PWA, optional Rust/Axum + SQLite sync, Tauri desktop. Open source (MIT), 580+ automated tests · [live app](https://anabasis.axonos.dev)
+- **[Anabasis](https://github.com/Frezzaroukos/anabasis)**: an offline-first tracker for weighted calisthenics and skill progressions. React and TypeScript PWA, optional Rust/Axum + SQLite sync, Tauri desktop. Open source (MIT), 1143 automated tests · [live app](https://anabasis.axonos.dev)
 - **[AXON OS](https://github.com/Frezzaroukos/axon-os)** *(archived)*: a local-first Linux action layer. It shows a preview and asks for explicit approval before any desktop automation, then verifies and records the result.
 - **Oxw Nou**: the storefront for my family's handmade candles. Catalogue, scent guide, order requests without prepayment, Greek and English · [oxwnou.com](https://oxwnou.com) *(private code)*
 - **Thermidor**: a privacy-first calorie diary PWA. Everything stays in the browser · [thermidor.axonos.dev](https://thermidor.axonos.dev) *(private code)*
