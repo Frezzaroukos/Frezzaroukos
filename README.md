@@ -20,15 +20,23 @@ I'm self-taught. I build small, careful tools for people and small businesses: a
 
 ## What I'm working on now
 
-- **Local inference on AMD.** Running Qwen4-35B-A3B (Q8_0, 59 GB) on an RX 7600 XT 16 GB with llama.cpp: 141 tok/s prompt, 12 tok/s generation (Vulkan, experts offloaded to CPU, single run). *Μέτρηση σε δική μου κάρτα.*
+- **Local inference on AMD.** Running Qwen4-35B-A3B (Q8_0, 59 GB) on an RX 7600 XT 16 GB with llama.cpp: 141 tok/s prompt, 19 tok/s generation (HIP, experts offloaded to CPU). *Μέτρηση σε δική μου κάρτα.*
 - **AXONOS**: a personal system for my own machine and projects, built to notice its own failures. The case study is on the [portfolio](https://portfolio.axonos.dev/case-study/noticing-failures).
 - Looking for a role in software or AI development, in Crete or remote.
 
 ## Open Source
 
-Contributing to [llama.cpp](https://github.com/ggml-org/llama.cpp) (~139k stars): HIP/ROCm backend docs and bug reproductions.
+Contributing to [llama.cpp](https://github.com/ggml-org/llama.cpp) (~139k stars), [ollama](https://github.com/ollama/ollama) (~190k stars), [garak](https://github.com/NVIDIA/garak) (~10k stars), and [L1B3RT4S](https://github.com/elder-plinius/L1B3RT4S) (~24k stars). Documentation, bug reproductions, and security analysis on my own AMD hardware.
+
+**llama.cpp:**
 - Docs PR [#34522](https://github.com/ggml-org/llama.cpp/pull/34522): HIP/ROCm backend guide *(open)*.
+- [Tutorial](https://github.com/ggml-org/llama.cpp/discussions/34835): running a 35B MoE model on a 16GB AMD GPU with `-cmoe`, real benchmarks.
 - Reproduced [#34186](https://github.com/ggml-org/llama.cpp/issues/34186#issuecomment-7661267009) and [#34167](https://github.com/ggml-org/llama.cpp/issues/34167#issuecomment-7661267295) on gfx1102 with measurements.
+
+**Other projects:**
+- ollama [#19463](https://github.com/ollama/ollama/issues/19463#issuecomment-7736233840): VRAM KV cache over-prediction proof for MoE models (3.76-6.26x).
+- garak [#2197](https://github.com/NVIDIA/garak/issues/2197#issuecomment-7736223121): MitigationBypass false-positive analysis, patch endorsement.
+- L1B3RT4S [#31](https://github.com/elder-plinius/L1B3RT4S/issues/31#issuecomment-7736241486): Claude 4+ jailbreak effectiveness analysis.
 
 ## What I can build for you
 
