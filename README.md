@@ -22,6 +22,7 @@ I'm self-taught. I build small, careful tools for people and small businesses: a
 
 - **Local inference on AMD.** Running Qwen4-35B-A3B (Q8_0, 59 GB) on an RX 7600 XT 16 GB with llama.cpp: 141 tok/s prompt, 19 tok/s generation (HIP, experts offloaded to CPU). *Μέτρηση σε δική μου κάρτα.*
 - **AXONOS**: a personal system for my own machine and projects, built to notice its own failures. The case study is on the [portfolio](https://portfolio.axonos.dev/case-study/noticing-failures).
+- **MNEME**: an alive memory system for multi-agent AI. Bitemporal SQLite facts, bge-m3 vector embeddings (LanceDB), decay-ranked semantic search, and an MCP API that every agent on the machine shares. 42 facts, 11 tools, automated health monitoring.
 - Looking for a role in software or AI development, in Crete or remote.
 
 ## Open Source
