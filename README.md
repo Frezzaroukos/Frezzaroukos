@@ -13,7 +13,7 @@ I'm self-taught. I build small, careful tools for people and small businesses: a
 
 ## What I've built
 
-- **ErrorBet**: AI-powered football odds anomaly detection. XGBoost + ELO + Dixon-Coles + Kelly criterion value betting, trained on 49,853 matches across 12 leagues. DuckDB, FastAPI, bilingual dashboard. *(private code)*
+- **ErrorBet**: AI-powered football odds anomaly detector. Trained on tens of thousands of historical matches across major European leagues. Live dashboard, bilingual. *(private code)*
 - **[Anabasis](https://github.com/Frezzaroukos/anabasis)**: an offline-first tracker for weighted calisthenics and skill progressions. React and TypeScript PWA, optional Rust/Axum + SQLite sync, Tauri desktop. Open source (MIT), 1143 automated tests · [live app](https://anabasis.axonos.dev)
 - **[AXON OS](https://github.com/Frezzaroukos/axon-os)** *(archived)*: a local-first Linux action layer. It shows a preview and asks for explicit approval before any desktop automation, then verifies and records the result.
 - **Oxw Nou**: the storefront for my family's handmade candles. Catalogue, scent guide, order requests without prepayment, Greek and English · [oxwnou.com](https://oxwnou.com) *(private code)*
@@ -21,9 +21,10 @@ I'm self-taught. I build small, careful tools for people and small businesses: a
 
 ## What I'm working on now
 
-- **Local inference on AMD.** Running Qwen4-35B-A3B (Q8_0, 59 GB) on an RX 7600 XT 16 GB with llama.cpp: 141 tok/s prompt, 19 tok/s generation (HIP, experts offloaded to CPU). *Μέτρηση σε δική μου κάρτα.*
+- **Local inference on AMD.** Running Qwen4-35B-A3B (Q8_0, 34.6 GB) on an RX 7600 XT 16 GB with llama.cpp: 141 tok/s prompt, 19 tok/s generation (HIP, experts offloaded to CPU). *Μέτρηση σε δική μου κάρτα.*
 - **AXONOS**: a personal system for my own machine and projects, built to notice its own failures. The case study is on the [portfolio](https://portfolio.axonos.dev/case-study/noticing-failures).
-- **MNEME**: an alive memory system for multi-agent AI. Bitemporal SQLite facts, bge-m3 vector embeddings (LanceDB), decay-ranked semantic search, and an MCP API that every agent on the machine shares. 42 facts, 11 tools, automated health monitoring.
+- **MNEME**: an alive memory system for multi-agent AI. Bitemporal SQLite facts, bge-m3 vector embeddings (LanceDB), decay-ranked semantic search, and an MCP API that every agent on the machine shares. 43 facts, 11 tools, automated health monitoring.
+- **ErrorBet**: a live odds anomaly detector for football. ML models, proprietary rating system, automated value detection.
 - Looking for a role in software or AI development, in Crete or remote.
 
 ## Open Source
@@ -46,4 +47,4 @@ Custom apps · websites and booking pages · bots and automations · logo and br
 
 ## Tools
 
-TypeScript, React, Next.js, Python, Rust (working level), SQL, Vitest, pytest · llama.cpp, Ollama, ROCm · Linux (Niri/Wayland), Tauri, Docker.
+TypeScript, React, Next.js, Python, Rust (working level), SQL, DuckDB, Vitest, pytest · llama.cpp, Ollama, ROCm · Linux (Niri/Wayland), Tauri, Docker.
