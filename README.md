@@ -11,7 +11,7 @@
                     └─────────────────────────────────────┘
 ```
 
-**[portfolio.axonos.dev](https://portfolio.axonos.dev)** · [Ελληνικά](https://portfolio.axonos.dev/el/) · [Services](https://portfolio.axonos.dev/#services)
+**[portfolio.axonos.dev](https://portfolio.axonos.dev)** · [Ελληνικά](https://portfolio.axonos.dev/el/) · [Services](https://portfolio.axonos.dev/#services) · [contact@axonos.dev](mailto:contact@axonos.dev) · [LinkedIn](https://www.linkedin.com/in/aggelos-frantzeskakis-7180b4361)
 
 ---
 
