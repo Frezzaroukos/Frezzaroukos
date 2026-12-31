@@ -1,9 +1,9 @@
 # Aggelos Frantzeskakis
 
-Self-taught developer from Rethymno, Crete. I build web products end to end and run them on Linux machines I look after myself.
+Self-taught developer from Rethymno, Crete, and founder of Anabasis. I build web products end to end and run them on Linux machines I look after myself.
 **Open to a junior role in software, automation or infrastructure, in Crete or remote.**
 
-*Αυτοδίδακτος developer από το Ρέθυμνο. Φτιάχνω εφαρμογές από άκρη σε άκρη και τις τρέχω σε μηχανήματα Linux που φροντίζω ο ίδιος.*
+*Αυτοδίδακτος developer από το Ρέθυμνο και founder του Anabasis. Φτιάχνω εφαρμογές από άκρη σε άκρη και τις τρέχω σε μηχανήματα Linux που φροντίζω ο ίδιος.*
 
 [Portfolio](https://portfolio.axonos.dev) · [Ελληνικά](https://portfolio.axonos.dev/el/) · [CV (PDF)](https://portfolio.axonos.dev/assets/Aggelos-Frantzeskakis-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/aggelos-frantzeskakis-7180b4361) · [contact@axonos.dev](mailto:contact@axonos.dev)
 
