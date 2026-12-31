@@ -11,7 +11,7 @@ Self-taught developer from Rethymno, Crete. I build web products end to end and 
 
 | | What it is | Built with |
 |---|---|---|
-| **[Anabasis](https://anabasis.axonos.dev)** · live | My training log for anyone who trains: see what you did last time and how far you have come. Keeps working with no signal | React, TypeScript, Rust |
+| **[Anabasis](https://anabasis.fit)** · live | A training log for anyone who trains: see what you did last time and how far you have come. Keeps working with no signal | My own product, in Greek and English |
 | **[MNEME](https://github.com/Frezzaroukos/mneme)** · alpha | Memory for AI agents that can answer "what did we know on that day?" | Python, SQLite, LanceDB, MCP |
 | **[cloud-restore-drill](https://github.com/Frezzaroukos/cloud-restore-drill)** | Restores the latest backup from S3 every day, checks the data, and raises an alarm on failure or on silence. Not on a real AWS account yet | OpenTofu, Python, GitHub Actions, Kubernetes |
 | **[local-llm-checks](https://github.com/Frezzaroukos/local-llm-checks)** | 47 graded questions, mostly in Greek, and 24 hidden instructions, for a language model you run yourself | Python |
